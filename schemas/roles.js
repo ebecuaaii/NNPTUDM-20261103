@@ -4,7 +4,7 @@ let roleSchema = new mongoose.Schema(
     {
         name: {
             type: String,
-            required: [true, "Role name is required"],
+            required: [true, "Role name is require"],
             unique: true
         },
         description: {

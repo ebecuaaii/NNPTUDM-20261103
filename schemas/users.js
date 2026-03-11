@@ -31,7 +31,7 @@ let userSchema = new mongoose.Schema(
         role: {
             type: mongoose.Schema.Types.ObjectId,
             ref: 'role',
-            required: false // Based on requirement but good to have
+            required: false
         },
         loginCount: {
             type: Number,
