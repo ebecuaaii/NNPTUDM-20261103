@@ -27,7 +27,8 @@ app.use('/api/v1/roles', require('./routes/roles'));
 app.use('/api/v1/products', require('./routes/products'))
 app.use('/api/v1/categories', require('./routes/categories'))
 
-mongoose.connect('mongodb+srv://ngoctrucnguyen3012_db_user:13012004nhnt@product.zz62kml.mongodb.net/NNPTUD-C4?appName=product');
+require('dotenv').config();
+mongoose.connect(process.env.MONGO_URI);
 mongoose.connection.on('connected', function () {
   console.log("connected");
 })
